@@ -64,7 +64,7 @@ Demo access is enabled by default in development and production. Set `DEMO_ENABL
 ### 1. Install dependencies
 
 ```sh
-git clone https://github.com/aialvi/autopost.git
+git clone https://github.com/oLuiixz/autopost.git
 cd autopost
 nvm use
 pnpm install --frozen-lockfile
