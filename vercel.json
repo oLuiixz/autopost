@@ -6,23 +6,5 @@
   "framework": "nextjs",
   "regions": [
     "iad1"
-  ],
-  "crons": [
-    {
-      "path": "/api/cron/daily-summary",
-      "schedule": "0 * * * *"
-    },
-    {
-      "path": "/api/cron/weekly-summary",
-      "schedule": "5 * * * *"
-    },
-    {
-      "path": "/api/cron/check-anomalies",
-      "schedule": "0 */2 * * *"
-    },
-    {
-      "path": "/api/cron/sync-platforms",
-      "schedule": "15 * * * *"
-    }
   ]
 }
