@@ -1,6 +1,6 @@
 # AutoPost deployment and live setup
 
-The production project is `aialvis-projects/autopost` on Vercel. Node.js 24 and
+Deploy this repository to your own Vercel project. Do not reuse the upstream project's production environment or credentials. Node.js 24 and
 pnpm are pinned by the project and package metadata. The demo works immediately;
 live services need the credentials below. Automated tests use controlled provider
 responses and temporary Neon records, and do not replace live account checks.
