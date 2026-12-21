@@ -12,7 +12,7 @@ export default {
       throw new Error(`Unconfigured cron expression: ${controller.cron}`);
     }
 
-    if (!env.AUTPOST_BASE_URL || !env.CRON_SECRET) {
+    if (!env.AUTOPOST_BASE_URL || !env.CRON_SECRET) {
       throw new Error("Missing AUTPOST_BASE_URL or CRON_SECRET Worker secret");
     }
 
