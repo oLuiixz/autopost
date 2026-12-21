@@ -1,0 +1,12 @@
+name = "autopost-cron"
+main = "src/index.js"
+compatibility_date = "2026-12-21"
+workers_dev = true
+
+[triggers]
+crons = [
+  "0 * * * *",
+  "5 * * * *",
+  "0 */2 * * *",
+  "15 * * * *"
+]
