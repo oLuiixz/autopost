@@ -28,7 +28,7 @@ The free Workers plan currently includes up to five Cron Triggers per account, 1
 3. From this directory, deploy the Worker:
    `wrangler deploy`
 4. Add the Worker secrets (never commit these values):
-   `wrangler secret put AUTPOST_BASE_URL`
+   `wrangler secret put AUTOPOST_BASE_URL`
    Enter the public base URL of the deployed AutoPost Vercel app, without a trailing slash.
    `wrangler secret put CRON_SECRET`
    Enter the exact same CRON_SECRET already configured in Vercel for AutoPost.
