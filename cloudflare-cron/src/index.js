@@ -13,10 +13,10 @@ export default {
     }
 
     if (!env.AUTOPOST_BASE_URL || !env.CRON_SECRET) {
-      throw new Error("Missing AUTPOST_BASE_URL or CRON_SECRET Worker secret");
+      throw new Error("Missing AUTOPOST_BASE_URL or CRON_SECRET Worker secret");
     }
 
-    const baseUrl = env.AUTPOST_BASE_URL.replace(/\\/+$/, "");
+    const baseUrl = env.AUTOPOST_BASE_URL.replace(/\/+$/, "");
     const response = await fetch(`${baseUrl}${path}`, {
       method: "GET",
       headers: {
